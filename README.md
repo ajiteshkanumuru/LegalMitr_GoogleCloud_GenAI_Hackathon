@@ -1,4 +1,4 @@
-# LegalMitr 2025 🇮🇳
+# LegalMitr 2025 
 
 **LegalMitr** is an AI-powered legal assistant tailored for the Indian legal context. It simplifies complex legal documents, identifies risks, and drafts professional legal agreements using Google's Gemini AI.
 
